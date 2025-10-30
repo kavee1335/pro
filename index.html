@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Pharese Kavengi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background:darkmagenta;
+            min-height: 100vh;
+        }
+
+        header {
+            background: darkgreen
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+    
+        }
+
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .my-picture {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .my-picture:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 300;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+
+        nav {
+            background: rgba(51, 51, 51, 0.95);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            position: relative;
+            transition: all 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 25px;
+        }
+
+
+        nav a:hover {
+            background: rgba(102, 126, 234, 0.1);
+            transform: translateY(-2px);
+        }
+
+        nav a:hover::before {
+            width: 100%;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 40px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            animation: slideInUp 0.6s ease-out;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        section h2 {
+            color: #667eea;
+            margin-bottom: 25px;
+            font-size: 2.2rem;
+            font-weight: 700;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        section h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+
+        section p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 10px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            border-left: 4px solid #667eea;
+        }
+
+        
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 50px;
+        }
+
+        footer h3 {
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        footer p {
+            margin-bottom: 20px;
+        }
+
+        footer a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border: 1px solid #667eea;
+            border-radius: 5px;
+            transition: background 0.3s;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            background: #667eea;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            header p {
+                font-size: 1rem;
+            }
+
+            .my-picture {
+                width: 150px;
+                height: 150px;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+
+            footer a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="profile-container">
+            <img src="c:\Users\Lincoln mwangi\Pictures\1000102280.jpg"alt="My Picture" class="my-picture"/>
+        </div>
+        <div>
+            <h1>I am Pharese Kavengi</h1>
+            <p>Today my aim is to write a project about me, everything that I like and my career, and also my dreams for my future life.</p>
+        </div>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#hobby">Hobby</a>
+        <a href="#career">Career</a>
+        <a href="#friends">Friends</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I'm Pharese Antony, a student at Kirinyaga University interested in web development. I'm trying my level best to strengthen my skills in coding as far as pertains to a tech student. The journey is not easy, but soon I believe I will perfect my skills in coding.</p>
+    </section>
+
+    <section id="hobby">
+        <h2>My Hobby</h2>
+        <p>Most of the time when I'm free, I like trying to create small projects that I can use to further my skills. I developed this hobby after realizing my career path, and as per now, I think I'm somehow better in my career since I can develop small projects using HTML and CSS.</p>
+    </section>
+
+    <section id="career">
+        <h2>My Career</h2>
+        <p>I don't want to talk more on it since it feels like I found myself in the wrong path. The career itself is <strong>Computer Science</strong>. It's not easy as a cup of tea, but it needs practice as far as coding pertains.</p>
+    </section>
+
+    <section id="friends">
+        <h2>My Friends</h2>
+        <ul>
+            <li>Rith</li>
+            <li>Mwende</li>
+            <li>Florence</li>
+            <li>Kawira</li>
+        </ul>
+        <p>Those are my most helpful friends who support me in my journey.</p>
+    </section>
+
+    <footer>
+    
+        <p>&copy; 2023 Pharese Kavengi. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
